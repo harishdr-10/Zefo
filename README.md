@@ -37,7 +37,4 @@ This project is being developed as a personal software application with a focus 
 - Multi-computer support
 - Inventory management
 - Billing reports
-
-## Developer
-
-Personal software development project.
+  
